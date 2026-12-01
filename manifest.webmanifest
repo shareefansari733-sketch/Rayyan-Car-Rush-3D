@@ -1,0 +1,15 @@
+{
+  "id": "/",
+  "name": "Rayyan Car Rush 3D",
+  "short_name": "Rayyan Rush",
+  "description": "Dodge traffic and race down an endless sunset highway.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#1a0b2e",
+  "theme_color": "#1a0b2e",
+  "icons": [
+    { "src": "/icons/car-192.png?v=2", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icons/car-512.png?v=2", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
