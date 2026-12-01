@@ -1,0 +1,9 @@
+.city-panel{position:absolute;left:18px;top:126px;display:flex;flex-direction:column;gap:5px;padding:12px 16px;width:235px;max-width:calc(100vw - 36px);background:rgba(24,37,34,.86);border-left:3px solid #dcc58c;border-radius:3px 10px 10px 3px;color:#f3eddc;pointer-events:none;box-shadow:0 4px 20px #17252033;font-family:Rajdhani,sans-serif}
+.city-route{font-size:10px;letter-spacing:2px;color:#cfbd91}.city-panel strong{font-size:27px;line-height:1.1;font-weight:700;letter-spacing:1px}#city-next{font-size:12px;letter-spacing:1px;color:#e3d6b3}#city-weather{font-size:11px;color:#bdc9bd}.city-panel progress{width:100%;height:3px;border:0;margin:3px 0;background:#536258;accent-color:#dec58c}.city-panel progress::-webkit-progress-bar{background:#536258}.city-panel progress::-webkit-progress-value{background:#dec58c}
+@media(max-width:600px){.city-panel{top:118px;left:12px;width:190px;padding:9px 12px;gap:3px}.city-panel strong{font-size:23px}.city-route{font-size:8px}#city-weather{font-size:10px}#city-next{font-size:10px}}
+@media(max-height:500px){.city-panel{top:100px;padding:6px 10px;width:180px}.city-panel strong{font-size:20px}#city-weather,.city-route{display:none}}
+
+#delhi-remaining{font-size:12px;font-weight:700;letter-spacing:1px;color:#f0d39c}.city-panel.arrived{border-color:#8cbd94;background:rgba(29,64,46,.93)}
+@media(max-height:500px){#delhi-remaining{font-size:10px}.city-panel{top:94px;gap:2px}}
+
+#distance{white-space:nowrap;font-size:clamp(15px,4.6vw,27px)}
